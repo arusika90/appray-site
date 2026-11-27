@@ -1,0 +1,53 @@
+# Appray
+
+> Appray is an iPhone and iPad app that helps founders, indie makers and product designers validate product ideas with Jobs To Be Done (JTBD) before writing code. Guided questions in 8 rounds, then Feature Court scores every feature against visible rules and the report gives each one a verdict: Build, Later, Kill or Prove, with a shortlist of what to test first.
+
+Key facts:
+
+- Platforms: iPhone and iPad, on the App Store: https://apps.apple.com/app/id6771850795
+- Price: free. The full Build / Kill / Prove report, report history, Markdown export and new quests stay free. Appray Pro is a one-off purchase of $4.99, no subscription: several ideas side by side, a laid-out PDF of the report and a comparison between 2 runs of the same project.
+- No AI: every verdict comes from scoring rules the app shows, so the same answers give the same report. Nothing is sent to an AI model.
+- Privacy: no account, no cloud, no networking code. Ideas and answers stay on the device.
+- Languages: English, German and Russian, following the device language.
+- Limits: Appray does not prove product-market fit and does not guarantee that an idea will work.
+- Made by Mariia Tararova, Rijeka, Croatia. Contact: support@appray.app
+
+## Pages
+
+- [Home](https://appray.app/): what Appray does and how it works
+- [FAQ](https://appray.app/faq/): offline use, data, price, refunds, help
+- [Support](https://appray.app/support/)
+- [Privacy Policy](https://appray.app/privacy/)
+- [Terms of Use](https://appray.app/terms/)
+- [Legal Notice](https://appray.app/legal/)
+
+## Blog: deciding what to build
+
+- [What "nothing leaves your device" actually costs people](https://appray.app/blog/the-cost-of-no-account-no-sync/): Appray keeps no account and nothing leaves your device. Six support emails from people who lost every verdict when they lost their phone taught me that promise has a real cost, not just a privacy upside.
+- [The bug report and the feature request were the same sentence, and it took me two days to see it](https://appray.app/blog/bug-report-was-the-feature-request/): A crash spike and a months-old feature request arrived the same week. I treated them as two separate problems on my list for two days, until I noticed they were describing the same thing from different sides.
+- [Should you reply to your own one-star reviews?](https://appray.app/blog/replying-to-one-star-reviews/): For four months I didn't reply to a single one- or two-star App Store review, on a policy I'd never actually examined. Then I replied to every one for a month, and found the real bug the policy had been burying.
+- [The refund requests that weren't failures](https://appray.app/blog/the-refund-requests-that-werent-failures/): Appray's refund rate sits around 2 percent. I spent months treating every one as a failure, until I actually read what people were asking for and noticed most of them had nothing wrong with the app at all.
+- [Feature creep doesn't feel like feature creep when you're the one doing it](https://appray.app/blog/feature-creep-when-youre-the-only-one-building/): Nine days building a widget for an app that is supposed to be opened rarely. Why feature creep doesn't feel like a mistake while you're the one making it, and the one question that finally caught it.
+- [I put "no AI" on the App Store page. Here's what happened](https://appray.app/blog/saying-no-ai-out-loud/): I kept the no-AI pledge quiet for months because it felt like a dare. Then I put it on the App Store page in large letters, and found out what that line actually does and doesn't do.
+- [What Apple actually rejected Appray for](https://appray.app/blog/what-apple-actually-rejected-appray-for/): I spent two weeks bracing for Apple to reject Appray under Guideline 4.2, Minimum Functionality. The rejection that actually came back had nothing to do with that.
+- [I thought Appray had no competition. I had the wrong rivals in mind](https://appray.app/blog/who-is-appray-really-competing-with/): Appray has almost no competitors in the App Store. I spent twelve days building against the wrong rival anyway, before I actually read what people said they'd been doing instead.
+- [People asked for a Face ID lock. That wasn't the actual problem.](https://appray.app/blog/face-id-lock-request-wasnt-about-security/): Eleven emails asked Appray for a Face ID lock. I nearly built it before rereading what people actually described, which wasn't a stolen phone, and the fix that problem needed cost nothing to use and took an afternoon.
+- [Appray has no analytics. Here's how I know what to fix anyway.](https://appray.app/blog/no-analytics-how-i-know-what-works/): What it actually takes to decide which features are working when no data leaves the device at all, from the founder of a no-AI, no-analytics iOS app.
+- [When is an MVP actually ready to launch?](https://appray.app/blog/when-is-an-mvp-actually-ready/): How I actually decided Appray was ready to submit, after six weeks of changes that had nothing to do with whether the app worked.
+- [How many user interviews do you actually need before you build?](https://appray.app/blog/how-many-user-interviews-before-you-build/): Everyone quotes a different number for how many user interviews you need before you build. I did fourteen, felt confident, and still got the first version wrong, for a reason the number never would have caught.
+- [Appray used to run on GPT-4. I pulled it after three weeks.](https://appray.app/blog/appray-used-to-run-on-gpt-4/): Appray's verdict engine ran on GPT-4 for its first three weeks. The same answers produced different verdicts on different days, and that's the real reason I pulled it, not the marketing reason I usually give.
+- [One-time payment or subscription: how I actually decided](https://appray.app/blog/subscription-or-one-time-price/): Why Appray's Pro unlock is a one-time 4.99 dollar purchase instead of a subscription, the spreadsheet that made the call, and the one number that nearly changed my mind.
+- [Should I translate Appray into other languages?](https://appray.app/blog/should-i-translate-appray/): Twenty six support emails arrived in German, Croatian or Italian, always written in careful English. Why I still haven't translated Appray, and the grammar problem nobody mentions when they tell you to localize your app.
+- [I built the feature people asked for most. Then came four months of silence.](https://appray.app/blog/feature-everyone-asked-for-and-nobody-used/): What happens after you ship the feature your users asked for most, when your app has no analytics to tell you if anyone used it. A story about PDF export, four months of silence, and emailing people by hand to find out.
+- [Two five-star reviews arrived the same week, asking for opposite things](https://appray.app/blog/when-users-want-opposite-things/): Two five-star reviews asked for opposite things in the same week, and I build a private app with no analytics to settle it. What I did instead of averaging the two requests.
+- [What I actually do with every feature request that comes in](https://appray.app/blog/what-i-do-with-every-feature-request/): How a solo founder actually triages feature requests without a roadmap tool: the one plain note I use for Appray, three questions instead of a priority score, and the pattern hiding across channels I nearly missed twice.
+- [How many people need to ask for a feature before you build it?](https://appray.app/blog/how-many-requests-before-you-build-it/): How many people have to ask for a feature before you build it? I tracked every request for four months. The count of five nearly cost me the one that mattered.
+- [Should I build an Android version?](https://appray.app/blog/should-i-build-an-android-version/): Nineteen emails asking for an Android version of a no-AI iOS app, and the honest maths on whether a solo founder should build one: revenue multiples, rewrite cost, and the request that turned out to be about something else entirely.
+- [Should you build a feature just because your competitor shipped it?](https://appray.app/blog/should-you-copy-a-competitors-feature/): Three competitors shipped an AI priority score in the same six weeks. I got four hours into copying it for my no-AI app before I checked what my own reviews actually said.
+- [When to kill a feature you already shipped](https://appray.app/blog/when-to-kill-a-feature-you-already-shipped/): Why the feature you have already shipped is the hardest one to cut, and the signal that finally got me to remove one from Appray after five weeks of avoiding it.
+- [How to prove a feature before you build it](https://appray.app/blog/how-to-prove-a-feature-before-you-build-it/): What Appray's 'Prove' verdict actually means in practice: why a fake door test I ran once felt wrong to me, what I use instead, and the two-week rule that stops 'prove it' from quietly becoming 'never'.
+- [A customer asked for a feature. Should you build it?](https://appray.app/blog/should-you-build-what-a-customer-asked-for/): How to tell a feature request worth building from one that is really asking for something else, using six months of real user emails as the test case.
+- [The features you build because they are fun to build](https://appray.app/blog/features-that-are-fun-to-build/): Why founders keep building features nobody asked for, and the specific reason the unnecessary ones always feel more urgent than the necessary ones.
+- [Feature prioritisation frameworks, honestly compared](https://appray.app/blog/feature-prioritisation-frameworks/): RICE, MoSCoW, Kano and value versus effort, compared by what each one is actually good at and where each quietly falls apart.
+- [How to decide what to cut from your MVP](https://appray.app/blog/what-to-cut-from-mvp/): How to decide what to cut from an MVP without gutting it: four tests that work better than arguing about priority, from someone who cut 31 features down to 9.
+- [Jobs To Be Done interview questions that get real answers](https://appray.app/blog/jtbd-interview-questions/): Eight Jobs To Be Done interview questions that get past polite answers, and how to tell a real answer from a friendly one.
