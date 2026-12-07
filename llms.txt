@@ -23,6 +23,7 @@ Key facts:
 
 ## Blog: deciding what to build
 
+- [The App Store keyword I was proudest of had zero searches behind it](https://appray.app/blog/app-store-keywords-nobody-searched-for/): Four months of Appray's 100-character keyword field went to words I was proud of, "jobs to be done" among them. App Store Connect's own search terms report says nobody had typed any of them.
 - [Why Appray never asks you for notification permission](https://appray.app/blog/why-appray-never-asks-for-notification-permission/): I spent six days building a local notification to bring people back to an unfinished interview, then found the real bug on day five: I'd never written the code to save their answers in the first place. The notification was a doorbell for a house with no door.
 - [When should you actually ask someone to rate your app?](https://appray.app/blog/when-to-ask-for-an-app-store-review/): Six of the nine one- and two-star reviews Appray has ever gotten arrived in the same six-week window, right after I wired the review prompt to fire at a moment I was sure counted as a win. It didn't, for a third of what the app tells people.
 - [What "nothing leaves your device" actually costs people](https://appray.app/blog/the-cost-of-no-account-no-sync/): Appray keeps no account and nothing leaves your device. Six support emails from people who lost every verdict when they lost their phone taught me that promise has a real cost, not just a privacy upside.
