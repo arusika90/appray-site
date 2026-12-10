@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://appray.app/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://appray.app/blog/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://appray.app/blog/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://appray.app/faq/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://appray.app/support/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://appray.app/privacy/</loc><lastmod>2026-12-03</lastmod></url>
@@ -37,5 +37,6 @@
   <url><loc>https://appray.app/blog/when-to-kill-a-feature-you-already-shipped/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://appray.app/blog/when-users-want-opposite-things/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://appray.app/blog/who-is-appray-really-competing-with/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://appray.app/blog/why-appray-has-no-onboarding-tutorial/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://appray.app/blog/why-appray-never-asks-for-notification-permission/</loc><lastmod>2026-12-03</lastmod></url>
 </urlset>
